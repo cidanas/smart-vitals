@@ -1,0 +1,3 @@
+D:\>cd D:\Programmes\Mosquitto
+
+D:\Programmes\Mosquitto>mosquitto -c mosquitto.conf -v

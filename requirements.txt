@@ -1,0 +1,29 @@
+# ============================================
+# REQUIREMENTS.TXT - Smart-Vitals
+# ============================================
+
+# Core
+python-dotenv==1.0.0
+
+# IoT & MQTT
+paho-mqtt==1.6.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Machine Learning
+scikit-learn==1.3.2
+
+# LLM & RAG
+langchain==0.1.0
+langchain-groq==0.0.1
+chromadb==0.4.22
+sentence-transformers==2.2.2
+
+# Frontend
+streamlit==1.30.0
+plotly==5.18.0
+
+# Utilities
+colorama==0.4.6
